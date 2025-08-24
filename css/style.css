@@ -1,0 +1,134 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+}
+
+body{
+    background-color: #958F90;
+    color: #F8F2F3;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 
+    'Lucida Grande', 'Lucida Sans', Arial, sans-serif   ;
+}
+
+#nome{
+    width: 920px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+.nome{
+    text-align: auto;
+    padding-top: 15px;
+    font-size: 50px;
+    padding-left: 40px;
+}
+
+#foto{
+    width: 920px;
+    padding: 15px;
+}
+
+.foto{
+    width: 450px;
+    float: left;
+    padding: 20px;
+}
+
+#menu{
+    width: 920px;
+    margin: 0 auto;
+    padding-left: 55px;
+}
+
+.menu{
+    text-align: auto;
+    padding: 10px;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+#sobre{
+    width: 920px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+.sobre{
+    font-size: 18px;
+    text-align: auto;
+    padding: 40px;
+}
+
+
+.menu a:visited, .menu a:link{
+    color: #F8F2F3;
+    padding: 8px 12px;
+    border-bottom: 1px solid;
+}
+
+.menu a:hover{
+    background-color: #F8F2F3;
+    color: #958F90;
+    text-decoration: none;
+}
+
+#formacao{
+    width: 920px;
+    margin: 0 auto;
+    padding: 15px;
+    
+}
+
+.formacao{
+   text-align: auto;
+    padding: 40px;
+}
+
+#experiencia{
+    width: 920px;
+    margin: 0 auto;
+    padding: 15px;
+    
+}
+
+.experiencia{
+    text-align: auto;
+    padding: 40px;
+}      
+
+#formulario{
+    width: 920px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+.formulario{
+    font-size: 18px;
+    text-align: auto;
+    padding: 40px;
+}
+
+#sites{
+    width: 920px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+.sites{
+    font-size: 18px;
+    text-align: auto;
+    padding: 40px;
+}
+
+.sites a:visited, .site a:link{
+    color: #F8F2F3;
+    padding: 8px 12px;
+    border: 1px solid;
+}
+
+.sites a:hover{
+    background-color: #F8F2F3;
+    color: #958F90;
+    text-decoration: none;
+}
